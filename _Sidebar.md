@@ -1,5 +1,7 @@
 # Links
 
+## [準備](getacc)
+
 ## [使い方](usage_index)
 
 ## [描画について](draw)
